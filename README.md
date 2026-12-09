@@ -14,5 +14,7 @@ A 2D interactive cooking game built with **Godot 4.7.2** where players assemble 
 ## You can here see how the game works !
 https://github.com/user-attachments/assets/3763364d-19c4-46d7-9284-6db49595df97
 
+# I did draw every single element by hand 
+
 
 
